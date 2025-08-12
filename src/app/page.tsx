@@ -14,7 +14,7 @@ export default function Home() {
       <StudioEditor
         options={{
           // ...
-          licenseKey: 'UNLICENSED',
+          licenseKey: process.env.NEXT_PUBLIC_LICENSE_KEY || 'UNLICENSED',
           plugins: [
             presetPrintable,
             canvasFullSize, // Optional
